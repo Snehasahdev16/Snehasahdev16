@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sneha Sahdev</h1>
 <h3 align="center">A passionate full stack developer from India</h3>
 
-- 🔭 I’m currently working on [AMP Builder with AI](https://github.com/Snehasahdev16/AMP-Email-Dashboard)
+- 🔭 My full stack project is [AMP Builder with AI](https://github.com/Snehasahdev16/AMP-Email-Dashboard)
 
 - 🌱 I’m currently learning **Spring MVC, Spring security**
 
